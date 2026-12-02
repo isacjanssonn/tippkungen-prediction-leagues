@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Tippkungen
+- Prototype state lives in an in-memory React context (src/lib/tipp-store.tsx) with demo data in src/lib/demo-data.ts; no backend yet, so swap to Lovable Cloud when real accounts are needed.
+- Scoring rules live in src/lib/scoring.ts (tested in scoring.test.ts) so UI and future server code share one source.
+- App is dark-only (`dark` class on <html>), mobile-first inside a max-w-md shell with bottom nav in AppShell.
